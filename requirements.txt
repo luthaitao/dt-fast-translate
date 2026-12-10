@@ -1,0 +1,5 @@
+requests>=2.31
+sherpa-onnx>=2.0.4
+sounddevice>=0.5
+dearpygui>=2.0
+pyinstaller>=6.0
